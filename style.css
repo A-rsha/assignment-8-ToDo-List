@@ -1,0 +1,10 @@
+#taskList li:hover {
+  background-color: blue;
+  cursor: pointer;
+  transform: scale(1.02);
+  transition: 0.2s;
+}
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
